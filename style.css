@@ -1,0 +1,117 @@
+/* 
+Flexbox - is a css property used to create a flexible layouts. 
+Allows you to arrange child elements in a row or column, 
+control its spacing,alignment and more.
+
+Syntax:
+display:flex; -> displays items in a row(horizontally)
+
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar-wrapper {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.navbar-nav {
+  width: 60%;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.logo {
+  width: 75px;
+  height: 75px;
+}
+
+.navbar-nav {
+  list-style: none;
+}
+.navbar-nav a {
+  text-decoration: none;
+  color: black;
+}
+
+.header {
+  display: flex;
+  justify-content: space-evenly;
+  width: 80%;
+  align-items: center;
+  margin: auto;
+}
+
+/* Image  */
+
+.Food-Image {
+  position: relative;
+  aspect-ratio: 9/10;
+  padding-top: 70%;
+}
+.Food-Image img {
+  position: absolute;
+  width: 40%;
+}
+
+.food1 {
+  top: 25%;
+  left: 5%;
+}
+.food2 {
+  top: 15%;
+  right: 20%;
+}
+.food3 {
+  top: 48%;
+  right: 30%;
+}
+
+/* Grid div */
+.grid-div {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  /*   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); */
+  width: 80%;
+  margin: auto;
+  gap: 50px;
+}
+
+.card-items img {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100px;
+  gap: 10px;
+}
+
+.card-items {
+  width: 65%;
+  gap: 10px;
+}
+
+.card-div {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin: auto;
+  width: 80%;
+  gap: 10px;
+}
+
+.top-items {
+  display: flex;
+  justify-content: space-between;
+}
+
+.top-items h1 {
+  font-size: large;
+  background-color: aliceblue;
+}
+
+.top-items p {
+  background-color: aliceblue;
+}
